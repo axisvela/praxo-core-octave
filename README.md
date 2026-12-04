@@ -65,7 +65,7 @@ Runnable examples live under [`language/octave/examples`](language/octave/exampl
 | --- | --- |
 | [advanced-delegation](language/octave/examples/advanced-delegation) | Octave wrappers for the shared MATLAB/Octave delegation and governance examples. |
 | [consumer](language/octave/examples/consumer) | Octave reuses the shared MATLAB/Octave example at `language/matlab/examples/consumer/consumer_example.m`. The `run.m` wrapper adds the shared Core and example paths, then runs the same deterministic allow/deny check. |
-| [kelivela](language/octave/examples/kelivela) | GNU Octave shares the `matlab-octave-core` KELIVELA adapter. It exposes `praxo.kelivela_session`, `praxo.kelivela_tools`, and the five `fs.*` tools. |
+| [kelivela](language/octave/examples/kelivela) | Standalone GNU Octave example: `main.m` uses `praxo.kelivela_session` and the five `fs.*` tools with an in-process transport. |
 | [live-model](language/octave/examples/live-model) | Octave reuses the shared MATLAB/Octave example at `language/matlab/examples/live-model/live_model_example.m`. The `run.m` wrapper adds the shared Core and example paths, then runs the same OpenAI-compatible `get_time` flow. |
 | [representative-chain](language/octave/examples/representative-chain) | Octave wrapper for the shared MATLAB/Octave representative chain. |
 
