@@ -82,7 +82,12 @@ Scenario-oriented tutorials live under `language/octave/Tutorial`. Planning cont
 
 ## Reference Applications
 
-No accepted end-to-end reference application is recorded for this language yet. Candidate goals are tracked in the [Reference Application Portfolio](https://axisvela.github.io/praxo-core/project/planning/roadmap/#reference-application-portfolio).
+Reference application sources live under `language/octave/application`. See each README for implementation scope and validation status.
+
+| Path | What it shows |
+| --- | --- |
+| [application](language/octave/application) | PRAXO-CORE (praxo-core, praxocore) can embed a governed agent loop in an existing Octave application without owning the host's identity, data, or business effects. |
+| [signal-trends-review](language/octave/application/signal-trends-review) | A GNU Octave reference application that runs the shared MATLAB/Octave signal review fixture and returns metrics with no mutating actions. It does not establish native MATLAB behavior or device integration. |
 
 ## Verify
 
