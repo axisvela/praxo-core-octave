@@ -1,6 +1,6 @@
 # PRAXO-CORE for GNU Octave
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. Native Octave Core for the PRAXO-CORE agent framework. This is the independent Octave package root at source version `0.11.0`; the source release is `octave/v0.14.0` and Octave Packages remains `0.9.0`. See [CHANGELOG.md](https://github.com/axisvela/praxo-core/blob/main/language/octave/CHANGELOG.md) for path-policy upgrade notes. It shares the implementation in `language/matlab-octave-core/+praxo` with the MATLAB package. It passes all eleven shared vector groups under GNU Octave 11.3.0 and includes the native agent loop, memory store, checkpoint allowlist, lexical path policy, context compaction, event sinks, middleware helpers, tool selection, an OpenTelemetry transport-seam sink, a retriever seam, and synchronous subagent delegation. It does not delegate behavior to Go or another language Core.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. Native Octave Core for the PRAXO-CORE agent framework. This is the independent Octave package root at source version `0.14.0`; the source release is `octave/v0.14.0`, Octave Packages publishes `0.12.0`, and the `0.14.0` package PR #907 is open. See [CHANGELOG.md](https://github.com/axisvela/praxo-core/blob/main/language/octave/CHANGELOG.md) for path-policy upgrade notes. It shares the implementation in `language/matlab-octave-core/+praxo` with the MATLAB package. It passes all eleven shared vector groups under GNU Octave 11.3.0 and includes the native agent loop, memory store, checkpoint allowlist, lexical path policy, context compaction, event sinks, middleware helpers, tool selection, an OpenTelemetry transport-seam sink, a retriever seam, and synchronous subagent delegation. It does not delegate behavior to Go or another language Core.
 
 ## At a glance
 
@@ -10,8 +10,8 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Registry | [Octave Packages](https://gnu-octave.github.io/packages/praxo-core/) |
 | Install | `pkg install -forge praxo-core` |
 | Source version | `0.14.0` |
-| Published version | `0.9.0` |
-| Publication status | published 0.9.0 on Octave Packages; source tag octave/v0.14.0; Octave 11.3.0 verification |
+| Published version | `0.12.0` |
+| Publication status | published 0.12.0 on Octave Packages; source tag octave/v0.14.0; 0.14.0 package PR #907 open; Octave 11.3.0 verification |
 | Canonical source tag | [`octave/v0.14.0`](https://github.com/axisvela/praxo-core/tree/octave/v0.14.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.3.0` |
