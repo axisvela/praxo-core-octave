@@ -48,7 +48,7 @@ See the [full GNU Octave README](language/octave/README.md) for complete install
 
 | Capability | Status | Detail |
 | --- | --- | --- |
-| OpenAI-compatible model | native | Shared `praxo.openai_compatible` implementation; SSE streaming reassembly |
+| OpenAI-compatible model | native | Shared `praxo.openai_compatible`; default Java `HttpURLConnection` transport requires a JVM, sends raw JSON, rejects redirects, incrementally bounds reads (16 MiB normal, 64 MiB SSE), and fully buffers SSE before `onDelta` |
 | Anthropic model | native | Shared `praxo.anthropic_compatible`; `onDelta` reassembles Anthropic SSE |
 | Gemini model | native | Shared `praxo.gemini_compatible`; `onDelta` reassembles Gemini SSE |
 | MCP client | native (transport seam) | Shared `praxo.mcp_client` implementation |
