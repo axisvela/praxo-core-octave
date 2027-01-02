@@ -26,7 +26,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 - MCP client: native (transport seam)
 - Harmovela sink: native
 - OpenTelemetry sink: native (transport seam)
-- Subagent delegation: native (synchronous seam)
+- Subagent delegation: native (governed)
 - Retriever: native
 
 ## Quick start
@@ -54,7 +54,7 @@ See the [full GNU Octave README](language/octave/README.md) for complete install
 | MCP client | native (transport seam) | Shared `praxo.mcp_client` implementation |
 | Harmovela sink | native | Shared `praxo.harmovela_sink` |
 | OpenTelemetry sink | native (transport seam) | Shared `praxo.otel_sink` and `praxo.otel_metrics_record_failure`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native (synchronous seam) | Shared `praxo.subagent_run`; no asynchronous manager |
+| Subagent delegation | native (governed) | Shared `praxo.delegation04_manager` / `praxo.delegation04_root` over Octave (serial admission) |
 | Retriever | native | Shared `praxo.document` and `praxo.retrieve_documents` |
 
 ## Examples
